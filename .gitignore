@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+dist/
+backup_renderline_20260411_151135/
+backup_renderline_legacy_20260412_150323/
+
+sdk.zip
+Новый текстовый документ.txt
+
+.DS_Store
+Thumbs.db
