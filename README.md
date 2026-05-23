@@ -145,6 +145,10 @@ During each `RenderDocument()` job, Cinema 4D can be busy until that job finishe
 - Packaging notes: `docs/PACKAGING.md`
 - Plugin ID notes: `docs/PLUGIN_IDS.md`
 
+## License
+
+This repository is distributed under the Renderline Custom License. See `LICENSE`.
+
 ## Legacy Build
 
 Renderline Legacy has been preserved as a backup for the S24-ready line. See `docs/PLUGIN_IDS.md` and `docs/RENDERLINE_MODERN_ROADMAP.md` for the product split and ID notes.

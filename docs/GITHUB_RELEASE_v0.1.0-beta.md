@@ -35,6 +35,7 @@ Modern public build for Cinema 4D 2023.0.0+.
 
 - This GitHub release publishes only the modern Renderline build.
 - The legacy S24 maintenance line is not included in the default user-facing release asset.
+- License: Renderline Custom License.
 - Configure render engine and output-related settings in Cinema 4D Render Settings first, then select the preset in Renderline if needed.
 
 ## Known limitations
